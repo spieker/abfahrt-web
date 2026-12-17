@@ -1,0 +1,15 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Datenquellen – Abfahrt</title>
+<style>:root{color-scheme:light dark;--bg:#F7F7F7;--fg:#101010;--muted:#666;--accent:#FFD600}
+@media(prefers-color-scheme:dark){:root{--bg:#101010;--fg:#F5F5F5;--muted:#A0A0A5}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1rem}
+header{border-bottom:4px solid var(--accent);padding-bottom:.5rem;margin-bottom:1rem;font-weight:700}
+a{color:inherit} em{color:var(--muted)}</style></head>
+<body><header>Abfahrt</header><h1>Datenquellen</h1>
+<p>Die Fahrplan- und Echtzeitinformationen werden über das unabhängige Open-Source-Projekt bvg-rest bezogen, das auf Verkehrsdaten der Berliner Verkehrsbetriebe zugreift.</p>
+<p>Vielen Dank an die Entwickler und Betreiber dieses Open-Source-Projekts.</p>
+<h2>Verwendete Dienste</h2>
+<ul><li>API (aktiver Anbieter): <a href="https://v6.bvg.transport.rest/">v6.bvg.transport.rest</a></li><li>Open-Source-Projekt: <a href="https://github.com/derhuerst/bvg-rest">github.com/derhuerst/bvg-rest</a></li><li>Berliner Verkehrsbetriebe: <a href="https://www.bvg.de/">bvg.de</a></li></ul>
+<p>bvg-rest ist eine öffentlich betriebene Community-Schnittstelle. Sie stellt die Daten bereit, die auch die BVG-App über ihre HAFAS-Schnittstelle anzeigt. Es besteht kein Vertragsverhältnis und keine garantierte Verfügbarkeit.</p>
+<h2>Nur für die Diagnose</h2>
+<p>Der manuelle Verbindungstest unter Einstellungen → Diagnose fragt zusätzlich die Schwesterinstanz <a href="https://v6.vbb.transport.rest/">v6.vbb.transport.rest</a> ab. Diese wird ausschließlich für diesen vom Nutzer ausgelösten Test verwendet, nicht für die Anzeige von Abfahrten.</p></body></html>
